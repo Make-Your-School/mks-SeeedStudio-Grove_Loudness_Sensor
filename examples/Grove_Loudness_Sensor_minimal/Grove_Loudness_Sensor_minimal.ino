@@ -4,7 +4,7 @@
 // Pin, an dem der Sensor angeschlossen ist
 const int sensorPin = A0;
 // Pause zwischen zwei Messungen (in Millisekunden)
-const int wartezeit = 200;
+const int wartezeit = 50;
 
 void setup() {
     delay(500);
@@ -22,7 +22,8 @@ void setup() {
 void loop() {
     // lese den analogen Pin: eine Zahl von 0 bis 1023
     int messwert = analogRead(sensorPin);
-    Serial.print("Lautstärke: ");
+    // Name:Wert ohne Leerzeichen - so versteht es auch der Serielle Plotter
+    Serial.print("Lautstärke:");
     Serial.println(messwert);
     delay(wartezeit);
 }
