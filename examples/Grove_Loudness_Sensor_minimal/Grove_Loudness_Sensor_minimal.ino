@@ -1,3 +1,5 @@
+// minimal Beispiel für den Lautstärke Sensor.
+// für eine Anleitung schaue in die readme.md Datei.
 
 int loudness;
 
