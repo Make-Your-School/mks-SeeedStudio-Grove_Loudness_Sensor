@@ -16,7 +16,7 @@ void setup() {
         1;
     }
     delay(500);
-    Serial.println("Grove_Loudness_Sensor_minimal.ino");
+    Serial.println("Lautstaerkesensor-minimal.ino");
 }
 
 void loop() {
