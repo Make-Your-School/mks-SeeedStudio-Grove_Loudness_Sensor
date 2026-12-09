@@ -1,5 +1,6 @@
 // minimal Beispiel für den Lautstärke Sensor.
 // für eine Anleitung schaue in die readme.md Datei.
+// Bauteil: mks-SeeedStudio-Grove_Loudness_Sensor
 
 // Pin, an dem der Sensor angeschlossen ist
 const int sensorPin = A0;
